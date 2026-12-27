@@ -24,6 +24,4 @@ How I structure multi-agent software work so outputs stay auditable and shippabl
 |---|---|---|
 | **Portfolio & Workmap Demo** | Interactive synthetic `Workmap` audit viewer (`Beacon` sample run), sanitized 4-layer harness architecture, and 2-page CV. | [Live Portfolio](https://ducnguyenenterprise.github.io/) · [Workmap Demo](https://ducnguyenenterprise.github.io/demos/workmap/) |
 | **Ormont** | End-to-end harness run: spec → SwiftUI/TCA + Rust encrypted sync → **199 automated tests** (`38` Rust, `131` unit/integration, `30` UI), green GitHub Actions CI, static landing page & browser trial. | [Repository](https://github.com/ducnguyenenterprise/ormont) · [Live Demo](https://ducnguyenenterprise.github.io/ormont/) |
-<!-- Uncomment once MacHUD repository is made public:
-| **MacHUD** | Constrained native systems run: `1.1 MB` zero-dependency C/Swift Apple Silicon HUD (`libIOReport`, `~0.2%` CPU, `22 MB` RAM, no `sudo`) packaged through the same verification pipeline. | [Repository](https://github.com/ducnguyenenterprise/machud) |
--->
+| **MacHUD** | Constrained native systems run: `1.1 MB` zero-dependency C/Swift Apple Silicon HUD (`libIOReport`, `~0.2%` CPU, `22 MB` RAM, no `sudo`) packaged through the same verification pipeline. | [Repository](https://github.com/qvasthq/MacHUD) · [Releases](https://github.com/qvasthq/MacHUD/releases/latest) |
